@@ -17,6 +17,9 @@
     <!-- Favicon -->
     <link rel="icon"
         href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💑</text></svg>">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 
 <body>
@@ -25,17 +28,32 @@
     <header class="hero">
         <div class="hero-content">
             <h1>Happy 3rd Anniversary My Love! ❤️</h1>
-            <p>Three years of laughter, love, and endless memories.</p>
-            <p>I love you to the moon and back! 🌙✨</p>
+            <p class="subtitle">Three years of laughter, love, and endless memories.</p>
+            <p class="love-note">I love you to the moon and back! 🌙✨</p>
             <button id="loveBtn" class="love-btn">
                 <span>Click for a Surprise</span> 🎁
             </button>
         </div>
+        <div class="scroll-indicator">
+            <span>Scroll for Love</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
     </header>
+
+    <!-- Love Letter Section -->
+    <section id="love-letter" class="glass-section">
+        <div class="content-wrapper">
+            <h2>My Promise to You 🤞</h2>
+            <p class="emotional-text">
+                "Every day with you feels like a beautiful dream I never want to wake up from.
+                You are my safe place, my biggest cheerleader, and my one true love."
+            </p>
+        </div>
+    </section>
 
     <!-- Gallery Section -->
     <section id="gallery">
-        <h2>Our Beautiful Moments</h2>
+        <h2>Our Beautiful Moments 📸</h2>
         <div class="gallery-grid">
             <!-- Images from public folder -->
             <div class="gallery-item"><img src="public/IMG_1596.JPG" alt="Our Memory 1" loading="lazy"></div>
@@ -48,12 +66,22 @@
         </div>
     </section>
 
+    <!-- Deep Love Section -->
+    <section id="deep-love" class="glass-section">
+        <div class="content-wrapper">
+            <h2>Why You Mean Everything 🌍</h2>
+            <p class="emotional-text">
+                "Life is beautiful because you are in it. You make the ordinary moments extraordinary."
+            </p>
+        </div>
+    </section>
+
     <!-- Video Section -->
     <section id="video">
         <h2>A Little Video For You 🎥</h2>
-        <div class="video-container">
+        <div class="video-container glass-card">
             <video controls>
-                <source src="public/7EF36C35-A95D-4F36-AB8A-9D0B467BCB45.MP4" type="video/mp4">
+                <source src="public/1_2.mp4" type="video/mp4">
                 Your browser does not support the video tag.
             </video>
         </div>
@@ -63,22 +91,28 @@
     <section id="quotes">
         <h2>Reasons I Love You 💖</h2>
         <div class="quotes-container">
-            <div class="quote-card">
+            <div class="quote-card glass-card">
                 <p class="quote-text">"In you, I've found the love of my life and my closest truest friend."</p>
             </div>
-            <div class="quote-card">
+            <div class="quote-card glass-card">
                 <p class="quote-text">"Every love story is beautiful, but ours is my favorite. 3 years down, forever to
                     go."</p>
             </div>
-            <div class="quote-card">
+            <div class="quote-card glass-card">
                 <p class="quote-text">"You are my sun, my moon, and all my stars. My world is brighter because of you."
                 </p>
             </div>
-            <div class="quote-card">
-                <p class="quote-text">"I didn't fall in love with you. I walked into love with you, with my eyes wide
-                    open, choosing to take every step along the way."</p>
+            <div class="quote-card glass-card">
+                <p class="quote-text">"I didn't fall in love with you. I walked into love with you, choosing to take
+                    every step along the way."</p>
             </div>
         </div>
+    </section>
+
+    <!-- Final Message -->
+    <section id="final-message" class="glass-section">
+        <h2>Forever & Always ♾️</h2>
+        <p class="emotional-text">I love you more than words can say.</p>
     </section>
 
     <!-- Footer -->
